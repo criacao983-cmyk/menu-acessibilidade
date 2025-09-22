@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Acessibilidade</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Minha Página de Exemplo</h1>
+    </header>
+
+    <main>
+        <p>Este é o conteúdo principal da página. O menu de acessibilidade está aqui para ajudar a personalizá-lo.</p>
+        <p>Ajuste o tamanho da fonte, contraste e espaçamento para uma leitura mais confortável.</p>
+    </main>
+
+    <div class="acessibilidade-menu">
+        <button id="abrir-menu-btn" aria-label="Abrir menu de acessibilidade">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+        </button>
+        
+        <div id="opcoes-menu" class="opcoes-menu-hidden" aria-hidden="true">
+            <h3>Opções de Acessibilidade</h3>
+            <label for="font-size">Tamanho da Fonte:</label>
+            <input type="range" id="font-size" name="font-size" min="100" max="200" value="100">
+            
+            <label for="contraste">Modo de Contraste:</label>
+            <button id="contraste-btn" aria-pressed="false">Ativar</button>
+            
+            <label for="espacamento">Espaçamento de Texto:</label>
+            <button id="espacamento-btn" aria-pressed="false">Ativar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
